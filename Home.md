@@ -1,2 +1,2 @@
 Welcome to the Parse-LTAR wiki!
-Coding began in September 2016. The parsing for NAL standards is minimal, but critical. They are very particular. Also create MD5 hash of the CSV file and FTP instructions. By June 2017 the code was flexible to use for more than one site.
+<p> Coding began in September 2016. The parsing for NAL standards is minimal, but critical. They are very particular. Also create MD5 hash of the CSV file and FTP instructions. By June 2017 the code was flexible to use for more than one site. </p>
